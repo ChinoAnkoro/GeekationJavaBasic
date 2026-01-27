@@ -48,7 +48,7 @@ public class Property {
 	}
 	
 	public void greeting() {
-		System.out.println("---------------------------------");
+		System.out.println("===================================");
 		System.out.println("物件名" + ":" +this.propertyName);
 		System.out.println("物件所有者名" + ":" + this.ownerName);
 		System.out.println("物件種別" + ":" + this.propertyType);

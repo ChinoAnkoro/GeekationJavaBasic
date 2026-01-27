@@ -18,7 +18,7 @@ public class Land extends Property {
 	
 	public void greeting() {
 		super.greeting();
-		System.out.println("広さ" + ":" + this.landSize);
-		System.out.println("---------------------------------");
+		System.out.println("広さ" + ":" + this.landSize + "㎡");
+		System.out.println("===================================");
 	}
 }

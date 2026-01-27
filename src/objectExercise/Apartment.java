@@ -18,7 +18,7 @@ public class Apartment extends Property{
 	
 	public void greeting() {
 		super.greeting();
-		System.out.println("間取り" + ":" + this.floorPlan + "㎡");
-		System.out.println("---------------------------------");
+		System.out.println("間取り" + ":" + this.floorPlan);
+		System.out.println("===================================");
 	}
 }
